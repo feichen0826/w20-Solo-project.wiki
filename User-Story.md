@@ -25,5 +25,4 @@ As a user, I want to be able to update the categories assigned to my campaign if
 
 
 Delete Categories from Campaign: 
-
 As a user, I want the option to remove categories from my campaign if they are no longer relevant to the project.
